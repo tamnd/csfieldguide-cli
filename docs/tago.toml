@@ -1,0 +1,10 @@
+title       = "csfg"
+baseURL     = "https://csfieldguide-cli.tamnd.com/"
+description = "Browse CS Field Guide computer science textbook"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/csfieldguide-cli"
